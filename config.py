@@ -1,0 +1,5 @@
+TOKEN = "8361686938:AAFEF_830_VZYQifJw-EZ8O4_kk2DNd11gU"
+BOT_NAME = "Security Student"
+BOT_USERNAME = "Sec_stubot"
+MAX_ADS = 4
+MUTE_DAYS = 10
